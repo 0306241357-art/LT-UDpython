@@ -1,0 +1,6 @@
+cau=input("nhap cau: ")
+tu=input("nhap tu: ")
+cau=cau.lower().split()
+tu=tu.lower().strip()
+dem= cau.count(tu)
+print(dem)
