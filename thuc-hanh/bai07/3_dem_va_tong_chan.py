@@ -1,5 +1,5 @@
 try:
-    n=int(input())
+    n=int(input("nhap n"))
     dem=0
     tong=0
     for i in range(1,n+1):

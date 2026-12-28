@@ -4,5 +4,5 @@ def giai_thua(n):
         tich *= i
     return tich
 
-n = int(input())
+n = int(input("nhap n"))
 print(giai_thua(n))

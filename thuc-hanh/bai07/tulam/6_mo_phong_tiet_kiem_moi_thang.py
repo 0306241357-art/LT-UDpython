@@ -1,5 +1,5 @@
-muc_tieu = int(input())
-gui_hang_thang = int(input())
+muc_tieu = int(input("nhap muc tieu"))
+gui_hang_thang = int(input("nhap gui hang thang"))
 
 so_tien = 0
 so_thang = 0

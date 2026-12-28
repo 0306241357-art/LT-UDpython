@@ -8,5 +8,5 @@ def la_so_nguyen_to(n):
             return False
     return True
 
-n = int(input())
+n = int(input("nhap n"))
 print(la_so_nguyen_to(n))

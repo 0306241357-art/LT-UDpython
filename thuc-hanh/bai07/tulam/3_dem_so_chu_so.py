@@ -1,4 +1,4 @@
-n = int(input())
+n = int(input("nhap n"))
 
 if n == 0:
   dem = 1

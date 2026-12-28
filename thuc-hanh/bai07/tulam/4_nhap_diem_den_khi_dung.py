@@ -2,7 +2,7 @@ dem = 0
 tong = 0.0
 
 while True:
-  diem = float(input())
+  diem = float(input("nhap diem"))
   if diem == -1:
     break
   if 0 <= diem <= 10:

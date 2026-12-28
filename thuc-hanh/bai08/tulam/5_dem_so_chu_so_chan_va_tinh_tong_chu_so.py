@@ -10,7 +10,7 @@ def thong_ke_chu_so(n):
       dem_chan += 1
     n //= 10
   return dem_chan, tong
-n = int(input())
+n = int(input("nhap n"))
 so_chan, tong_chu_so = thong_ke_chu_so(n)
 print(so_chan)
 print(tong_chu_so)

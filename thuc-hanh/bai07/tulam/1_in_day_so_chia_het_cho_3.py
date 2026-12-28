@@ -1,4 +1,4 @@
-n = int(input())
+n = int(input("nhap n: "))
 
 ket_qua = []
 for i in range(1, n + 1):

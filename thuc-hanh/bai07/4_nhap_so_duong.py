@@ -1,6 +1,6 @@
 while True:
     try:
-        n=int(input())
+        n=int(input("nhap n"))
     except ValueError:
         print("sai kieu")
         continue

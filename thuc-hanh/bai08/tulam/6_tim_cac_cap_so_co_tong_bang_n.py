@@ -1,4 +1,4 @@
-n = int(input())
+n = int(input("nhap n"))
 co_cap = False
 
 for a in range(1, n):

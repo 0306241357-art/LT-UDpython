@@ -7,7 +7,7 @@ def la_so_nguyen_to(k):
   return True
 
 
-n = int(input())
+n = int(input("nhap n"))
 dem = 0
 tong = 0
 

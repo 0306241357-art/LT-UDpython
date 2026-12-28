@@ -1,7 +1,7 @@
 bi_mat=7
 dem=0
 while True:
-    doan=int(input())
+    doan=int(input("nhap n"))
     dem+=1
     if doan<bi_mat:
         print("lon hon")
